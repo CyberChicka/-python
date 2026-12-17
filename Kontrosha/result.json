@@ -1,0 +1,51 @@
+{
+    "event_type": {
+        "Conference": 9,
+        "Workshop": 3,
+        "Meetup": 5,
+        "Hackathon": 4,
+        "Seminar": 3
+    },
+    "status": {
+        "Completed": 20,
+        "Scheduled": 2,
+        "Canceled": 2
+    },
+    "city_totals": {
+        "Berlin": 4482.96,
+        "London": 3091.5,
+        "Amsterdam": 1575.0,
+        "Lisbon": 1020.0,
+        "Prague": 1860.0,
+        "Vienna": 2940.0
+    },
+    "best_city": {
+        "b_city": "Berlin",
+        "t_price": 4482.96
+    },
+    "best_total_person": {
+        "Shelby": 6
+    },
+    "organizers": {
+        "Gordon": {
+            "num_events": 4,
+            "num_participants": 14
+        },
+        "Lizette": {
+            "num_events": 4,
+            "num_participants": 13
+        },
+        "Hermine": {
+            "num_events": 5,
+            "num_participants": 15
+        },
+        "Vince": {
+            "num_events": 3,
+            "num_participants": 10
+        },
+        "Marta": {
+            "num_events": 4,
+            "num_participants": 12
+        }
+    }
+}
